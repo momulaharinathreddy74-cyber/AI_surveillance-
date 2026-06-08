@@ -2,7 +2,7 @@ Here's an improved version of the `README.md` file for your project that include
 
 ---
 
-# Real-Time Surveillance and Analytics System 🚨
+# Real-Time Surveillance and Analytics System
 
 ## Overview
 
