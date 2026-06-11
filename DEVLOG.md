@@ -11,3 +11,6 @@ Surveillance analytics project notes.
 ## 2026-06-28
 - Streamlit dashboard UX improvements
 
+## 2026-06-11
+- Improve cache invalidation
+
