@@ -14,3 +14,6 @@ Surveillance analytics project notes.
 ## 2026-06-11
 - Improve cache invalidation
 
+## 2026-06-13
+- Adjust logging verbosity
+
