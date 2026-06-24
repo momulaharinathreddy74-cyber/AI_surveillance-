@@ -5,3 +5,6 @@ Surveillance analytics project notes.
 ## 2026-06-17
 - Zone intrusion detector calibration
 
+## 2026-06-24
+- Dashboard metrics and alert tuning
+
