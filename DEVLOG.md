@@ -8,3 +8,6 @@ Surveillance analytics project notes.
 ## 2026-06-24
 - Dashboard metrics and alert tuning
 
+## 2026-06-28
+- Streamlit dashboard UX improvements
+
